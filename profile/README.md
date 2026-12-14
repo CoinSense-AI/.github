@@ -15,12 +15,11 @@ Final project · B.Sc. Computer Science, AI Engineering track · The Academic Co
 
 Every trading cycle is one run of a LangGraph graph. The agents share a single state and never call each other directly.
 
-```mermaid
-flowchart LR
-    D[Data Agent] --> R[Risk Agent] --> S[Strategy Agent] --> V[Supervisor] --> E[Execution Agent]
-    classDef agent fill:#0f172a,stroke:#1e3a5f,color:#ffffff,stroke-width:2px;
-    class D,R,S,V,E agent;
-```
+<div align="center">
+
+**Data Agent** &nbsp;→&nbsp; **Risk Agent** &nbsp;→&nbsp; **Strategy Agent** &nbsp;→&nbsp; **Supervisor** &nbsp;→&nbsp; **Execution Agent**
+
+</div>
 
 | Agent | Role |
 | --- | --- |
@@ -38,11 +37,12 @@ flowchart LR
 ![LangGraph](https://img.shields.io/badge/LangGraph-1e3a5f?style=for-the-badge&logo=langchain&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-1e3a5f?style=for-the-badge&logo=openai&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-1e3a5f?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e3a5f?style=for-the-badge&logo=postgresql&logoColor=white)
 <br>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e3a5f?style=for-the-badge&logo=postgresql&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-1e3a5f?style=for-the-badge&logo=pytorch&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-1e3a5f?style=for-the-badge&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-1e3a5f?style=for-the-badge&logo=huggingface&logoColor=white)
+<br>
 ![MLflow](https://img.shields.io/badge/MLflow-1e3a5f?style=for-the-badge&logo=mlflow&logoColor=white)
 ![React](https://img.shields.io/badge/React-1e3a5f?style=for-the-badge&logo=react&logoColor=white)
 ![Solana](https://img.shields.io/badge/Solana-1e3a5f?style=for-the-badge&logo=solana&logoColor=white)
