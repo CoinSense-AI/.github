@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a5f&height=220&section=header&text=CoinSense%20AI&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Autonomous%20Multi-Agent%20Trading%20Research&descSize=20&descAlignY=60&descColor=ffffff" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0a1a3f,100:1e3a8a&height=200&section=header&text=CoinSense%20AI&fontSize=62&fontColor=ffffff&fontAlignY=40&desc=Autonomous%20Multi-Agent%20Trading%20Research&descSize=20&descAlignY=63&descColor=ffffff" width="100%"/>
 
 ### An autonomous multi-agent system for Solana meme-coin trading, built around decision-making and risk management.
 
@@ -33,19 +33,19 @@ Every trading cycle is one run of a LangGraph graph. The agents share a single s
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-1e3a5f?style=for-the-badge&logo=python&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1e3a5f?style=for-the-badge&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-1e3a5f?style=for-the-badge&logo=openai&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-1e3a5f?style=for-the-badge&logo=fastapi&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1e3a8a?style=for-the-badge&logo=python&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1e3a8a?style=for-the-badge&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-1e3a8a?style=for-the-badge&logo=openai&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-1e3a8a?style=for-the-badge&logo=fastapi&logoColor=white)
 <br>
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e3a5f?style=for-the-badge&logo=postgresql&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-1e3a5f?style=for-the-badge&logo=pytorch&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-1e3a5f?style=for-the-badge&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-1e3a5f?style=for-the-badge&logo=huggingface&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e3a8a?style=for-the-badge&logo=postgresql&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-1e3a8a?style=for-the-badge&logo=pytorch&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-1e3a8a?style=for-the-badge&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-1e3a8a?style=for-the-badge&logo=huggingface&logoColor=white)
 <br>
-![MLflow](https://img.shields.io/badge/MLflow-1e3a5f?style=for-the-badge&logo=mlflow&logoColor=white)
-![React](https://img.shields.io/badge/React-1e3a5f?style=for-the-badge&logo=react&logoColor=white)
-![Solana](https://img.shields.io/badge/Solana-1e3a5f?style=for-the-badge&logo=solana&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-1e3a8a?style=for-the-badge&logo=mlflow&logoColor=white)
+![React](https://img.shields.io/badge/React-1e3a8a?style=for-the-badge&logo=react&logoColor=white)
+![Solana](https://img.shields.io/badge/Solana-1e3a8a?style=for-the-badge&logo=solana&logoColor=white)
 
 </div>
 
@@ -59,8 +59,3 @@ Every trading cycle is one run of a LangGraph graph. The agents share a single s
 | **Noa Ben Yehonatan** | Execution Agent, paper-trading engine, React dashboard |
 | **Bar Engel** | Supervisor, LangGraph orchestration, FastAPI server, PostgreSQL schema |
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,100:0f172a&height=110&section=footer" width="100%"/>
-
-</div>
