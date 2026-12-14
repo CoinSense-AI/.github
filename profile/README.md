@@ -17,7 +17,7 @@ Every trading cycle is one run of a LangGraph graph. The agents share a single s
 
 <div align="center">
 
-**Data Agent** &nbsp;→&nbsp; **Risk Agent** &nbsp;→&nbsp; **Strategy Agent** &nbsp;→&nbsp; **Supervisor** &nbsp;→&nbsp; **Execution Agent**
+**Data** &nbsp;→&nbsp; **Risk** &nbsp;→&nbsp; **Strategy** &nbsp;→&nbsp; **Supervisor** &nbsp;→&nbsp; **Execution**
 
 </div>
 
